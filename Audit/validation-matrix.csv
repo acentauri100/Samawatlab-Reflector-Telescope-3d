@@ -1,0 +1,24 @@
+﻿ID,Gate,Test,Input_or_sample,Independent_expected,Actual,Error_unit,Tolerance,Status,Evidence,Notes
+SRC-01,G0,Tinjau panduan pembuat,hlm. 2–6,Identitas dan topologi,"8 pipa, dua sangkar, Dobson",,,PASS,Dokumen/Acuan.md,Geometri baru
+NUM-01,G1,Acuan nominal,D150 F750 H45 d35,L605 b145 dmin29,"605, 145, 29",,,PASS,Koordinat.csv,mm
+NUM-02,G1,Hukum pemantulan vektor,6 rancangan × 120 sinar,Residual <1e-8 mm,maks 4.551e-13 mm,,,PASS,uji-optik.csv,"Bidang tak terhingga, permukaan ideal, tanpa uji halangan"
+NUM-03,G1,Tolak input tidak sesuai,7 konfigurasi,7 ditolak,7 ditolak,,,PASS,solve,"Termasuk NaN, sekunder kecil, posisi rel tak pas"
+GEO-01,G2,Interferensi awal,P02 bulat dan profil,Tidak bertumpuk,"800,948 mm³",,,FAIL,Sel awal,Revisi sisi bawah sel ke y = −83
+GEO-01R,G2,Interferensi setelah revisi,18 kasus × 1770 pasangan,"Tidak ada perpotongan volume >0,01 mm³",0 terdeteksi,,,PASS,interferensi-tabung.csv,60 bentuk tabung utama. Tidak mencakup baut atau kepala EQ
+GEO-02,G2,Mesh dan volume,6 profil × 12 STL,1 benda tertutup per STL,72 tervalidasi,,,PASS,pemeriksaan-STL.csv,Rincian volume untuk 150/750
+GEO-03,G2,STEP baca kembali,17 bentuk,valid satu solid,17 valid,,,PASS,CadQuery dan OCCT,"Selisih volume STL vs STEP terbesar 0,12833%"
+GEO-04,G2,Ekspor ulang melalui OpenSCAD,17 berkas,Simple yes,17 berhasil,,,PASS,OpenSCAD CGAL,Tanpa pesan kesalahan
+VIS-01,G3,Inspeksi proyeksi,Potongan P11 pada tepi z=0,Irisan tampak,Irisan kosong,,,FAIL,P11 awal,Geser penampang ke z = −14 mm
+VIS-01R,G3,Penampang internal dan pola,12 P dan 5 D,Ada kontur,17 berisi lintasan,,,PASS,SVG dan XML,Ukuran lembar tidak sama dengan ukuran komponen
+VIS-02,G3,Rakitan dan dua dudukan,"Kamera awal, terurai, jalur cahaya",Terlihat,Tinjauan layar,,,PASS,Chromium 158,Layar ponsel disimulasikan
+GUI-01,G4,Interaksi dan parameter,"Rakit lepas, 10 langkah, isolasi, lintang, fokus, pelacakan",Tanpa galat JavaScript,Berhasil,,,PASS,Chromium offline,Tanpa telemetri
+GUI-02,G4,Layar dan kontrol sentuh,"360×800, 390×840, 820×420, 1366×768",4 tab tidak meluap horizontal,16 kondisi lolos,,,PASS,Playwright,Peristiwa sentuh dikirim pada 390×844
+GUI-03,G4,Perangkat Android fisik,Chrome Android,Akselerasi dan unduhan,Belum diuji,,,NOT RUN,,Gunakan browser penuh
+GUI-04,G4,Impor ulang,114/500 → 130/650 H51 → JSON awal,150/750,150/750,,,PASS,Playwright,Ketika offline
+OUT-01,G5,XML pertama,P06 berisi simbol &,Lolos,Ditolak parser,,,FAIL,Validasi XML,Karakter di-escape sebelum ekspor
+OUT-01R,G5,SVG mm dan viewBox,18 SVG,18 valid,18 valid,,,PASS,check_svg.py,Skala digital
+OUT-02,G5,Ekspor browser vs paket,51 data bersama,Berkas sama,51 identik,,,PASS,ZIP produksi dan folder Prototipe,STEP dan GLB tambahan paket utama
+OUT-03,G5,GLB,Pose awal EQ,Geometri terbaca dan finite,443 instans,,,PASS,trimesh,Unit m
+OUT-04,G5,CorelDRAW dan skala cetak nyata,SVG,100 mm,Belum diuji,,,NOT RUN,,Ukur penggaris kalibrasi
+PHY-01,G6,Daya cengkeram dan beban,"Cetak, ulir, standoff dan penahan",Tidak selip atau retak,Belum diuji,,,NOT RUN,,Gunakan pengganti kaca dahulu
+PHY-02,G6,Kinerja optik dan EQ,"Kolimasi, fokus, lintasan dan kestabilan",Sesuai pengukuran,Belum diuji,,,NOT RUN,,Tidak menjamin performa pengamatan

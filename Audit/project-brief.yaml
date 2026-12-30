@@ -1,0 +1,33 @@
+project:
+  name: SamawatLab Instrument Studio — Newton
+  version: P1
+  research_owner: Muhammad Thoyfur / SamawatLab
+  instrument_type: Newtonian terbuka untuk observasi malam
+  variant: 150/750 delapan pipa, EQ Jerman modular atau Dobsonian meja
+  intended_measurement: Tata letak optik paraaksial, rakitan, jarak dan panjang potong nominal
+  target_accuracy: {value: null, unit: mm, basis: prototipe tanpa data pengukuran}
+  primary_sources: [https://la3emedim.fr/en/blog/smallest/, https://www.printables.com/model/1325533-ost-open-smallest-telescope-newton-150750]
+model:
+  geometry_topology: Dua sangkar terhubung 8 pipa dan satu profil tumpuan
+  angle_origin: Sudut mekanis DEC nol sejajar sumbu polar lokal yang terangkat
+  positive_direction: Kaidah tangan kanan; sudut internal radian, tampilan derajat
+  reference_frame: Y atas dunia, Z kutub tinggi horizontal sebelum kemiringan, OTA lokal +Z ke langit +X ke okuler
+  hemisphere_or_side: Tinggi kutub absolut dan pilihan belahan dari tanda lintang
+  inputs_location: false
+  inputs_datetime: false
+  ephemeris: {required: false}
+mechanical:
+  datum: z0 di vertex primer, x0 pada sumbu optik, y negatif ke rel
+  components: Lihat Daftar.csv dan model
+  size_presets_mm: [[114,500],[130,650],[150,750]]
+  fabrication_method: FDM, logam dan optik beli, kayu untuk rocker
+  calibration_method: Kupon uji, ukuran aktual, fokus tak hingga dan kolimasi
+design:
+  high_contrast: true
+  editable_colors: true
+outputs:
+  standalone_html: true
+  interactive_assembly: true
+  github_pages: true
+  physical_validation: false
+  publication_permission: false

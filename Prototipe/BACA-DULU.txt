@@ -1,0 +1,27 @@
+SAMAWATLAB INSTRUMENT STUDIO  /  NEWTON P1  /  150-750
+Prototipe digital, semua panjang dalam mm. Tidak untuk Matahari. Uji beban tiruan dahulu.
+Buka Daftar.csv (UTF-8 pemisah titik koma) dan Koordinat.csv. Kode P dicetak. Kode D01–D05 dipotong hanya untuk Dobson. Nama xN adalah jumlah salinan, bukan faktor skala.
+Mulai P12. Periksa dimensi dengan kaliper, kompensasi lubang dan tap setelah tes. Coba PETG atau ASA, 4–6 perimeter sebagai titik awal. P11 dan P08 dapat dibalik pada slicer. Sangga overhang sesuai kebutuhan. Cek orientasi lapisan terhadap tarikan. Ukur lagi sesudah terkena suhu kerja. Tidak ada rating beban.
+P01, P05, P06 Ø210. Alas 220. Margin tiap sisi 5. Jangan skala seluruh STL agar pas. P09 gunakan 4 per pipa. Labeli orientasi baji.
+Fokus nominal 750. Sekunder berada di z 605. Bidang fokus pada x 145. Profil 2040 598, 8 pipa Ø10/8 masing-masing 591,74. Konfirmasi fokus dengan jig sementara. Nilai desimal hasil matematika, bukan toleransi bengkel.
+P10 dan P11 adalah focuser manual. O04 hanya alternatif. D dan E adalah pilihan mounting terpisah. E01–E05, E07 dan E08 contoh bagian paket EQ beli. Cek kompatibilitas rel, beban dan lintang. Jangan mencetak poros atau penjepit penahan beban dari model tampilan.
+STL biner mm, CAD OpenSCAD memuat bentuk pada ukuran aktif. Ubah parameter lewat HTML dan ekspor kembali. SVG P adalah irisan pemeriksaan, SVG D pola kayu 1:1.
+Lintang rendah. Pastikan kepala EQ dapat dimiringkan ke 7° dan pemberat bebas kaki tripod.
+
+RAKITAN
+P02   Sel primer — Pasang tiga bantalan dan baut penyetel pada sel. Uji diameter memakai replika ringan. Tambahkan pilar dan klip tanpa menekan kaca.
+P01   Pelat dan pegas — Hubungkan sel ke pelat belakang melalui tiga pegas. Atur celah awal 12 mm secara merata.
+T01   Profil dan delapan pipa — Pasang profil 2040. Cocokkan ring baji dengan arah pipa, lalu kencangkan sambungan secara bersilang.
+P05   Sangkar atas — Hubungkan ujung pipa serta profil ke cincin bawah. Pasang tiga spacer, panel focuser dan cincin spider.
+O02   Cermin diagonal — Uji penahan dengan beban tiruan. Pasang diagonal 45° beserta tali pengaman. Atur offset dan kemiringan melalui hub.
+P10   Focuser & okuler — Pasang rumah, tabung geser dan pengunci nilon. Cek jangkauan fokus pada objek astronomi sebelum menetapkan panjang akhir.
+E01   Tripod dan lintang — Lebarkan kaki, kunci pengaku dan pasang kepala. Arahkan sumbu polar ke kutub yang sesuai belahan bumi.
+E03   Poros dan sadel — Kenali sumbu RA dan DEC pada kepala jadi. Kunci keduanya. Pemisahan di layar untuk belajar, jangan membongkar bantalan pabrikan.
+E08   Pemberat — Arahkan batang ke bawah. Tahan pemberat, kunci dekat kepala dan pasang kembali stopper sebelum memuat teleskop.
+E06   Gabungkan & seimbangkan — Kunci rel ke profil lalu ke sadel. Tahan beban dan seimbangkan satu sumbu pada satu waktu. Geser rel untuk DEC dan beban untuk RA.
+D04   Alas berputar — Pasang kaki, tiga pad PTFE dan poros azimut. Atur tekanan mur sampai lancar dan stabil.
+D03   Rocker — Pasang kedua tiang sejajar dan tegak. Kuatkan pangkal dengan siku dan pengaku.
+D01   Sadel kayu — Pasang dasar dan pipi sadel ke profil dengan T-nut. Lepaskan rel EQ dahulu.
+D06   Poros ketinggian — Pasang dua baut poros dan ring gesek. Uji keseimbangan, gerak ke zenit serta celah belakang dengan beban tiruan.
+
+Acuan konsep La 3ème dimension, https://la3emedim.fr/en/blog/smallest/ dan https://la3emedim.fr/assets/SMALLEST%20-%20README.pdf . Geometri P1 dirancang mandiri, tidak dijamin dapat ditukar dengan kit OST. Kredit proyek Muhammad Thoyfur / SamawatLab.
